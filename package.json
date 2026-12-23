@@ -14,7 +14,7 @@
   "dependencies": {
     "@webcoder49/code-input": "^2.8.3",
     "abcjs": "^6.7.1",
-    "highlight.js": "^11.11.1",
+    "highlight.js": "^11.13.0",
     "highlightjs-abc": "github:paulrosen/highlightjs-abc#0dff0ab12ad49a365163e527f05ed62d06f3fdf6",
     "vue": "^3.5.43",
     "vue-router": "^5.4.0"
